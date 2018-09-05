@@ -2,7 +2,7 @@
 `docker-compose up --build`
 
 ## Tag image and upload to Docker Hub
-Tag image with: `docker tag [Image OD] mrgottham/osdevgrp:websites`<br>
+Tag image with: `docker tag [Image ID] mrgottham/osdevgrp:websites`<br>
 Push image with: `docker push mrgottham/osdevgrp:websites`
 
 ## Create container in Azure (downloading from Docker Hub)

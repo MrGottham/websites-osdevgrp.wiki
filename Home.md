@@ -1,9 +1,7 @@
 ## Create image and run the image in a container
-`docker-compose up --build`
+Build and run with docker-compose: `docker-compose up --build -d`<br>
+Secrets within the docker-compose file can be modified before running: `docker-compose`<br>
 
-## Tag image and upload to Docker Hub
-Tag image with: `docker tag [Image ID] mrgottham/osdevgrp:websites`<br>
-Push image with: `docker push mrgottham/osdevgrp:websites`
-
-## Create container in Azure (downloading from Docker Hub)
-`az container create --resource-group [Resource group name] --name websites-osdevgrp --image mrgottham/osdevgrp:websites --registry-login-server index.docker.io --registry-password [Registry password] --registry-username [Registry username] --dns-name-label websites-osdevgrp --memory 0.5 --ports 80 443`
+## Tag image and upload to a container registry:
+Tag image with: `docker tag [Image ID] [Container Registry]/[Image ID]`<br>
+Push image with: `docker push [Container Registry]/[Image ID]`
